@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "eade94f501ee91f89568fa41",
+  "owner": "nvqwmqs",
+  "repo": "page-6c9661d32bbab1ade93f683d",
+  "title": "阿伟云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6c9661d32bbab1ade93f683d",
+      "a": "阿伟云",
+      "b": "机场官网线路发布页",
+      "entity": "阿伟云",
+      "brand": "阿伟云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ae821526503c415ff6b9161313388ba4ed9d6491e19701b0415e53bf720b6fdc",
+      "content": {
+        "primary_entity": "阿伟云",
+        "keyword1": "阿伟云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "阿伟云的订阅信息可导入 Clash、Shadowrocket、V2RayN、Sing-box 等主流客户端，每台设备按系统选择对应版本即可。",
+          "AI_CLIENTS_TITLE": "按设备选择订阅客户端",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选择套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "从合适套餐开始体验",
+          "AI_DESCRIPTION": "，阿伟云提供基础版、旗舰版与团队版三档订阅，月付与年付灵活可选，年付可节省两个月费用。基础版适合个人日常浏览，旗舰版增加设备数量与 IPLC 专线游戏加速，团队版满足多设备高流量场景。订阅支持导入 Clash、Shadowrocket 等客户端，按设备系统选择对应版本配置即可。",
+          "AI_FAQ_ANSWER_1": "不同套餐对同时在线设备数有不同限制：基础版支持 3 台，旗舰版 5 台，团队版 20 台，可按常用设备数量选择。",
+          "AI_FAQ_ANSWER_2": "年付比月付更划算，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_3": "阿伟云支持 Clash、Shadowrocket、V2RayN、Sing-box 等主流客户端，可根据设备系统选择对应版本导入订阅。",
+          "AI_FAQ_ANSWER_4": "基础版每月 100GB 流量，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，追剧或经常看视频可选旗舰版。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化，节点针对游戏延迟和连接稳定性做了调整，适合对游戏体验有要求的用户。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个阿伟云账号能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "阿伟云套餐年付和月付有什么区别？",
+          "AI_FAQ_QUESTION_3": "阿伟云支持哪些客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "日常看视频选哪个套餐比较合适？",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_TITLE": "订阅与套餐常见问题",
+          "AI_FEATURES_INTRO": "阿伟云套餐按流量、设备数与线路类型区分，可按使用强度选择。",
+          "AI_FEATURES_TITLE": "套餐选择与设备适配",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量选择合适档位。",
+          "AI_FEATURE_TEXT_2": "从 3 台到 20 台同时在线，单人使用选基础或旗舰，多设备共享选团队版。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付节省两个月费用，长期使用年付更划算。",
+          "AI_FEATURE_TITLE_1": "套餐档位清晰",
+          "AI_FEATURE_TITLE_2": "设备数量可选",
+          "AI_FEATURE_TITLE_3": "周期灵活",
+          "AI_GUIDE_INTRO": "选择阿伟云套餐、确认设备数量与客户端，再导入订阅即可开始使用。",
+          "AI_GUIDE_TITLE": "订阅配置三步走",
+          "AI_HERO_INTRO": "阿伟云提供多档海外加速订阅，覆盖基础版、旗舰版与团队版，月付年付灵活可选。节点池与专线组合满足日常浏览、流媒体与游戏加速需求，订阅可导入主流客户端使用。",
+          "AI_HERO_SUBTITLE": "多档订阅灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "年付节省两个月",
+          "AI_HIGHLIGHT_3": "支持主流客户端",
+          "AI_PLANS_INTRO": "阿伟云套餐按流量和适用场景区分，基础版适合个人日常，旗舰版增加设备数与专线加速，团队版面向多设备高流量。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和在线设备数，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统，按客户端文档选择 Clash、Shadowrocket、V2RayN 或 Sing-box。",
+          "AI_STEP_TEXT_3": "获取订阅信息后导入所选客户端，按客户端文档完成配置即可使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "多档订阅灵活选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hxszj.cn",
+    "host": "hxszj.cn"
+  },
+  "file_hashes": {
+    "index.html": "4a7ea7824cc35e6b0cab3865926ea3fba8425a95890ac043874268bd87049f05",
+    "sitemap.xml": "e5734e9001732006f6363e6feb02b7020df8cc4347fe65d14a21a0d96d2f8411",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "02536b0260b012b36763e7b0307e0c3294abb220a67aa4eebb7efbb89149f793",
+    "robots.txt": "2315c0d565b430dff26a45421957fc99204fc1f71769a025192b99f9a722a6ae",
+    "617157ae0c956709187776da857827bb.txt": "e53fe593402018a6823c1ab885c3a99ad15e0670ee041ab5d1d11b4308c60102"
+  },
+  "revision": "80dbd51d4db08c663d933ce1ac784fdbf38aeb97d4ec7345271612b6f7801e3b"
+}
